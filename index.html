@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cài firmware cho Read Pico</title>
+  <script type="module"
+    src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.6; color: #222; }
+    h1 { font-size: 1.6em; }
+    .warn { background: #fff4e0; border-left: 4px solid #e09a1b; padding: 10px 14px; margin: 16px 0; }
+    esp-web-install-button { display: inline-block; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>Cài firmware cho Read Pico</h1>
+
+  <div class="warn">
+    Cài đặt sẽ <b>xoá toàn bộ bộ nhớ trong</b> của máy (firmware cũ và cài đặt cũ).
+    Sách và file trên thẻ TF không bị ảnh hưởng.
+  </div>
+
+  <ol>
+    <li>Dùng <b>Chrome</b> hoặc <b>Edge</b> trên máy tính.</li>
+    <li>Cắm Read Pico vào máy tính bằng cáp USB có truyền dữ liệu.</li>
+    <li>Bấm nút bên dưới, chọn cổng COM của máy, rồi đồng ý xoá khi được hỏi.</li>
+    <li>Đợi đến khi báo hoàn tất, sau đó khởi động lại máy.</li>
+  </ol>
+
+  <esp-web-install-button manifest="manifest.json">
+    <span slot="unsupported">Trình duyệt này không hỗ trợ. Hãy dùng Chrome hoặc Edge trên máy tính.</span>
+    <span slot="not-allowed">Trang phải được mở qua HTTPS hoặc localhost.</span>
+  </esp-web-install-button>
+
+  <p><small>Firmware dựa trên mã nguồn mở Pico Page (GPL-3.0-or-later).</small></p>
+</body>
+</html>
